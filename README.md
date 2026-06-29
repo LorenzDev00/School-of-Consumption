@@ -1,4 +1,4 @@
-# Escuela de Consumo, Ayuntamiento de Salamanca
+# Escuela de Consumo - Ayto de Salamanca 
 
 This project documents the structural and visual redesign of the **Escuela de Consumo** website, hosted in Moodle.
 
