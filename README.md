@@ -41,10 +41,6 @@ The final version of the website can be explored directly on the [live site](htt
 - `screenshots/` — original homepage screenshots
 - `README.md` — project documentation
 
-## Live Version
-
-The redesigned version is available on the live website of Escuela de Consumo.
-
 ## Project Context
 
 This project was completed as part of my volunteering experience with the European Solidarity Corps in Salamanca, where I contributed to improving the digital presentation of a public educational platform.
